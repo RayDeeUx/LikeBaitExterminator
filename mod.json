@@ -1,17 +1,17 @@
 {
-	"geode": "5.0.0-beta.2",
+	"geode": "5.10.1",
 	"gd": {
 		"win": "2.2081",
 		"mac": "2.2081",
 		"ios": "2.2081",
 		"android": "2.2081"
 	},
-	"version": "v1.4.3",
+	"version": "v1.4.4",
 	"id": "raydeeux.likebaitexterminator",
 	"name": "LikeBaitExterminator",
 	"developer": "RayDeeUx",
 	"description": "Replaces like-baiting comments with text of your choice.",
-	"repository": "https://github.com/RayDeeUx/LikeBaitExterminator",
+	"repository": "https://codeberg.org/RayDeeUx/LikeBaitExterminator",
 	"settings": {
 		"enabled": {
 			"name": "Enabled",
