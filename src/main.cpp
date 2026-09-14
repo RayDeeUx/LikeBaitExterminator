@@ -19,6 +19,7 @@ class $modify(CommentCell) {
 			return;
 		}
 		const std::string& commentString = geode::utils::string::toLower(static_cast<std::string>(p0->m_commentString));
+		geode::log::info("the comment: {}", commentString);
 		if (Mod::get()->getSettingValue<bool>("enabled") && isLikebait(commentString) && p0->m_userID != 16) {
 			if (Mod::get()->getSettingValue<bool>("markAsSpam")) p0->m_isSpam = true;
 			this->setUserObject("originalComment"_spr, CCString::create(p0->m_commentString));
