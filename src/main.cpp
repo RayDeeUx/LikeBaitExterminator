@@ -43,9 +43,9 @@ class $modify(DailyLevelNode) {
 };
 
 class $modify(InfoLayer) {
-	bool init(GJGameLevel* level, GJUserScore* score, GJLevelList* list) {
-		if (!InfoLayer::init(level, score, list)) return false;
-		if (!level) return true;
+	bool init(GJGameLevel* level, GJUserScore* score, GJLevelList* list, GJEditorSoundConfig* config) {
+		if (!InfoLayer::init(level, score, list, config)) return false;
+		if (!level || config || score || list) return true;
 		currentLevelID = level->m_levelID.value();
 		return true;
 	}
